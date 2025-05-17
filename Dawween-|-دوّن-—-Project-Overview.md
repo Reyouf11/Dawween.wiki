@@ -12,6 +12,7 @@ This app combines task management with a clean, user-friendly calendar view to h
 - Frontend: HTML, CSS, JavaScript (ES6 classes)
 - Version Control: Git, GitHub
 
+---
 
 **Team Members:**  
 [Hoor,M,N,R]

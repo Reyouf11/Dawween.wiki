@@ -6,7 +6,7 @@
 
 * Customizable interface colors and text sizes
 
-* Reminder/alarm settings for tasks
+* Reminder settings for tasks
 
 * Contact Us page for feedback
 

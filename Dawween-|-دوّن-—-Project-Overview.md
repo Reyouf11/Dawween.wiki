@@ -17,7 +17,7 @@ This app combines task management with a clean, user-friendly calendar view to h
 
 **Team Members:**  
 [Hoor]
-[M]
-[N]
-[R]
+[Mariah Alkhalefah]
+[Nora alotaibi]
+[Reyouf alotaibi]
 ***

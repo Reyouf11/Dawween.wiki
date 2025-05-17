@@ -23,13 +23,13 @@ G --> G2[Settings]
 G --> G3[Contact Us]
 
 F --> H[7 Day Boxes]
-H --> I["Add Task" button]
+H --> I["Add Task" button"]
 
 I --> J[Popup: Enter Task Description]
 J -->|OK| K[Popup: Enter Task Time]
 J -->|Cancel| F
 
-K -->|OK| L[Popup: Select Priority (High/Medium/Low)]
+K -->|OK| L[Popup: Select Priority (High - Medium - Low)]
 K -->|Cancel| F
 
 L -->|OK| M[Task Added to Day Box]
@@ -50,5 +50,6 @@ G3 --> W[Contact Us Page]
 W --> X[Input Email Address]
 W --> Y[Input Message]
 W --> Z[Send Button]
+
 
 ```

@@ -23,7 +23,7 @@ G --> G2[Settings]
 G --> G3[Contact Us]
 
 F --> H[7 Day Boxes]
-H --> I["Add Task" button"]
+H --> I[Add Task Button]
 
 I --> J[Popup: Enter Task Description]
 J -->|OK| K[Popup: Enter Task Time]
@@ -42,7 +42,7 @@ N --> Q[Set Reminder Time (minutes)]
 
 G2 --> R[Settings Page]
 R --> S[Input Username]
-R --> T[لون السمة (Pick Color)]
+R --> T[لون السمة - Pick Color]
 R --> U[Reminder Time Before Task]
 R --> V[Save Settings]
 
@@ -50,6 +50,7 @@ G3 --> W[Contact Us Page]
 W --> X[Input Email Address]
 W --> Y[Input Message]
 W --> Z[Send Button]
+
 
 
 ```

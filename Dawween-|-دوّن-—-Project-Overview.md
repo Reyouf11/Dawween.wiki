@@ -16,5 +16,8 @@ This app combines task management with a clean, user-friendly calendar view to h
 ---
 
 **Team Members:**  
-[Hoor,M,N,R]
+[Hoor]
+[M]
+[N]
+[R]
 ***

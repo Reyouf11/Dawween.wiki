@@ -8,11 +8,13 @@ This app combines task management with a clean, user-friendly calendar view to h
 
 **Technologies Used:**
 
-- Backend: Node.js, Express, MongoDB
-- Frontend: HTML, CSS, JavaScript (ES6 classes)
+- Backend: Node.js, Express
+- Frontend: HTML, CSS, JavaScript
+- Database: MongoDB
 - Version Control: Git, GitHub
 
 ---
 
 **Team Members:**  
 [Hoor,M,N,R]
+***

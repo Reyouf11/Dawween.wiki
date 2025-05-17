@@ -7,7 +7,6 @@ The flowchart below shows the basic user flow and system components of Dawween:
 - Backend manages data storage and user sessions
 
 
-
 ```mermaid
 flowchart TD
 A[Sign In Page] -->|Enter username & password| B{Has Account?}
@@ -50,7 +49,4 @@ G3 --> W[Contact Us Page]
 W --> X[Input Email Address]
 W --> Y[Input Message]
 W --> Z[Send Button]
-
-
-
 ```
